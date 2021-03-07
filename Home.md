@@ -5,3 +5,15 @@ Ensure that you download the correct plugin for your platform.
 - Velocity: `unifiedmetrics-velocity-x.y.z.jar`
 
 After downloading the plugin, proceed by placing the plugin in your `plugins` folder.
+
+## Configuration
+The main configuration file (`config.toml`) can be located in `plugins/UnifiedMetrics` or `config/UnifiedMetrics`.
+
+```yml
+[server]
+name = "main" # This will be used for InfluxDB
+
+[metrics]
+enabled = true
+driver = "prometheus" # Metrics driver to use; prometheus or influx
+```
