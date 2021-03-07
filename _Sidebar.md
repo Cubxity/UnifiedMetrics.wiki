@@ -1,5 +1,5 @@
-
-### [Home](Home)
+## Getting Started
+- [Home](Home)
 
 ## Metrics Driver
 - [Prometheus](Prometheus)
