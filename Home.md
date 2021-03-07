@@ -9,7 +9,7 @@ After downloading the plugin, proceed by placing the plugin in your `plugins` fo
 ## Configuration
 The main configuration file (`config.toml`) can be located in `plugins/UnifiedMetrics` or `config/UnifiedMetrics`.
 
-```yml
+```toml
 [server]
 name = "main" # This will be used for InfluxDB
 
@@ -17,3 +17,5 @@ name = "main" # This will be used for InfluxDB
 enabled = true
 driver = "prometheus" # Metrics driver to use; prometheus or influx
 ```
+
+The driver configuration file is located at `UnifiedMetrics/driver/{name}.toml`. Please refer to the driver's wiki page for more info.
