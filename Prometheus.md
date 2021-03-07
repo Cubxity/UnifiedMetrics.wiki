@@ -33,7 +33,7 @@ services:
     security_opt:
       - no-new-privileges:true
     ports:
-      - 25565:25565
+      - 25565:25565 # This will expose the container to the internet
     networks:
       - default
       - prometheus
