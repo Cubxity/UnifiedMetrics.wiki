@@ -59,6 +59,6 @@ volumes:
 
 **influx_init.iql:**
 
-```iql
+```sql
 CREATE DATABASE "unifiedmetrics";
 ```
