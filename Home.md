@@ -19,3 +19,7 @@ driver = "prometheus" # Metrics driver to use; prometheus or influx
 ```
 
 The driver configuration file is located at `UnifiedMetrics/driver/{name}.toml`. Please refer to the driver's wiki page for more info.
+
+## Getting started
+- [Prometheus](https://github.com/Cubxity/UnifiedMetrics/wiki/Prometheus)
+- [InfluxDB](https://github.com/Cubxity/UnifiedMetrics/wiki/InfluxDB)
