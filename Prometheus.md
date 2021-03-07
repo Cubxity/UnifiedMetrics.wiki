@@ -9,6 +9,7 @@ port = 8080
 ```
 
 ## Docker-compose example
+Note that Prometheus does not require authentication by default. Avoid exposing Prometheus to the internet without authentication.
 
 **docker-compose.yml:**
 
