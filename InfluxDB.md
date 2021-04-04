@@ -33,7 +33,7 @@ services:
       INFLUXDB_ADMIN_USER: influx
       INFLUXDB_ADMIN_PASSWORD: influx # CHANGE THIS IF YOU PLAN TO EXPOSE INFLUXDB TO THE INTERNET!
   minecraft:
-    image: cubxity/minecraft-server:1.16.5-paper-adopt15
+    image: cubxity/minecraft-server:paper-1.16.5-adopt15
     restart: always
     security_opt:
       - no-new-privileges:true
