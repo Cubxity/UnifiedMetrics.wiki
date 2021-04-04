@@ -28,7 +28,7 @@ services:
     networks:
       - prometheus
   minecraft:
-    image: cubxity/minecraft-server:1.16.5-paper-adopt15
+    image: cubxity/minecraft-server:paper-1.16.5-adopt15
     restart: always
     security_opt:
       - no-new-privileges:true
