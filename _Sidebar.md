@@ -1,4 +1,4 @@
-- [Getting Started](getting-started/Getting Started)
+- [Getting Started](getting-started/Getting-Started)
   - [Installation](getting-started/Installation)
   - [Configuration](getting-started/Configuration)
 
@@ -7,5 +7,6 @@
   - [InfluxDB](driver/InfluxDB)
 
 - Guides
-  - [InfluxDB with Docker](guides/InfluxDB With Docker)
+  - [InfluxDB With Docker](guides/InfluxDB-With-Docker)
+  - [Prometheus With Docker](guides/Prometheus-With-Docker)
   - Prometheus on Kubernetes (coming soon)
