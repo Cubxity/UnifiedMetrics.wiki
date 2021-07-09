@@ -1,6 +1,11 @@
-## Getting Started
-- [Home](Home)
+- [Getting Started](getting-started/Getting Started)
+  - [Installation](getting-started/Installation)
+  - [Configuration](getting-started/Configuration)
 
-## Metrics Driver
-- [Prometheus](Prometheus)
-- [InfluxDB](InfluxDB)
+- Drivers
+  - [Prometheus](driver/Prometheus)
+  - [InfluxDB](driver/InfluxDB)
+
+- Guides
+  - [InfluxDB with Docker](guides/InfluxDB With Docker)
+  - Prometheus on Kubernetes (coming soon)
