@@ -1,12 +1,12 @@
-- [Getting Started](getting-started/Getting-Started)
-  - [Installation](getting-started/Installation)
-  - [Configuration](getting-started/Configuration)
+- [Getting Started](Getting-Started)
+  - [Installation](Installation)
+  - [Configuration](Configuration)
 
 - Drivers
-  - [Prometheus](driver/Prometheus)
-  - [InfluxDB](driver/InfluxDB)
+  - [Prometheus](Prometheus)
+  - [InfluxDB](InfluxDB)
 
 - Guides
-  - [InfluxDB With Docker](guides/InfluxDB-With-Docker)
-  - [Prometheus With Docker](guides/Prometheus-With-Docker)
+  - [InfluxDB With Docker](InfluxDB-With-Docker)
+  - [Prometheus With Docker](Prometheus-With-Docker)
   - Prometheus on Kubernetes (coming soon)

@@ -23,4 +23,4 @@ authentication:
 
 ## Guides
 
-- [InfluxDB With Docker](../guides/InfluxDB-With-Docker)
+- [InfluxDB With Docker](InfluxDB-With-Docker)

@@ -92,4 +92,4 @@ Prometheus should now start scraping metrics from the server(s).
 
 ## Further reading
 
-- [Prometheus](../driver/Prometheus)
+- [Prometheus](Prometheus)

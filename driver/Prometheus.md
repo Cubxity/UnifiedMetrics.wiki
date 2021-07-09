@@ -11,4 +11,4 @@ http:
 
 ## Guides
 
-- [Prometheus With Docker](../guides/Prometheus-With-Docker)
+- [Prometheus With Docker](Prometheus-With-Docker)

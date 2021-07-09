@@ -131,4 +131,4 @@ Save the configuration and restart the server.
 
 ## Further reading
 
-- [InfluxDB](../driver/InfluxDB)
+- [InfluxDB](InfluxDB)
