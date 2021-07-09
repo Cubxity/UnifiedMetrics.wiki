@@ -39,7 +39,7 @@ services:
 
 networks:
   prometheus:
-    internal: true
+    external: true
 
 volumes:
   data-prometheus:
