@@ -15,7 +15,7 @@ metrics:
     tick: true
     events: true
 ```
-> **Tips:** You can set the server name by using the `UNIFIEDMETRICS_SERVER_NAME` environment variable.
+> **Tip:** You can set the server name by using the `UNIFIEDMETRICS_SERVER_NAME` environment variable.
 
 The driver configuration file is located at `UnifiedMetrics/driver/{name}.yml`.
 Please refer to the driver's wiki page for more info.
