@@ -35,7 +35,7 @@ services:
     environment:
       DOCKER_INFLUXDB_INIT_MODE: setup
       DOCKER_INFLUXDB_INIT_USERNAME: influx
-      DOCKER_INFLUXDB_INIT_PASSWORD: influx # Change this to something secure
+      DOCKER_INFLUXDB_INIT_PASSWORD: A$ecurePassword # Change this to something secure
       DOCKER_INFLUXDB_INIT_ORG: yourorg # Feel free to change this
       DOCKER_INFLUXDB_INIT_BUCKET: unifiedmetrics # Feel free to change this
 
@@ -132,3 +132,4 @@ Save the configuration and restart the server.
 ## Further reading
 
 - [InfluxDB](InfluxDB)
+- [Grafana](Grafana)
