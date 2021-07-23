@@ -74,7 +74,7 @@ prometheus:
 ### Network Configuration
 
 The following config is configured to use the `prometheus` network. If you are using a frontend like **Pterodactyl**,
-change it to `pterodactyl_new`.
+change it to `pterodactyl_nw`.
 
 ```diff
     entrypoint:
