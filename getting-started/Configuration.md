@@ -8,8 +8,11 @@ server:
 metrics:
   enabled: true # The main switch
   driver: "prometheus" # Valid values: prometheus, influx
-  collectors: # Toggles for various metrics
-    system: true
+  collectors:
+    systemGc: true
+    systemMemory: true
+    systemProcess: true
+    systemThread: true
     server: true
     world: true
     tick: true
