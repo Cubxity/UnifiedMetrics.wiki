@@ -98,7 +98,15 @@ If you are using the `prometheus` network, make sure to create it with the follo
 $ docker network create prometheus
 ```
 
-Prometheus should now start scraping metrics from the server(s).
+### Running
+
+To run the Grafana Agent stack, run the following command:
+
+```bash
+$ docker-compose up -d --remove-orphans
+```
+
+Grafana Agent should now start scraping metrics from the server(s).
 
 ## Further reading
 

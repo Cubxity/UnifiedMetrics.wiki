@@ -75,7 +75,7 @@ $ docker network create influxdb
 
 ### Running
 
-To run the InfluxDB stack, run the following comamnd:
+To run the InfluxDB stack, run the following command:
 
 ```bash
 $ docker-compose up -d --remove-orphans
