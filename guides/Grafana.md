@@ -6,7 +6,7 @@ This guide will show you how to set up and configure Grafana dashboard for Unifi
 
 - Sign up on [Grafana](https://grafana.com) and create an organization.
 - Follow the given instructions.
-- Launch Grafana from Grafana Cloud dashboard
+- Launch Grafana from Grafana Cloud dashboard.
 
 ### Self-hosted Grafana
 
