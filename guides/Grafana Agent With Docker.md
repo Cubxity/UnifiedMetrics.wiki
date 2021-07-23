@@ -36,7 +36,6 @@ services:
     entrypoint:
       - /bin/agent
       - -config.file=/etc/agent-config/agent.yml
-      - -prometheus.wal-directory=/tmp/agent/wal
     networks:
       - prometheus
 
@@ -78,8 +77,9 @@ The following config is configured to use the `prometheus` network. If you are u
 change it to `pterodactyl_new`.
 
 ```diff
-    security_opt:
-      - no-new-privileges:true
+    entrypoint:
+      - /bin/agent
+      - -config.file=/etc/agent-config/agent.yml
     networks:
 -      - prometheus
 +      - pterodactyl_nw
