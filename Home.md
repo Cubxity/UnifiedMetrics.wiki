@@ -1,4 +1,4 @@
-Welcome to UnifiedMetrics' wiki! Head over to [Getting Started](getting-started/Getting-Started) to get started.
+Welcome to UnifiedMetrics' wiki! Head over to [Getting Started](Getting-Started) to get started.
 
 UnifiedMetrics is a fully-featured free and open-source metrics collection plugin for Minecraft servers.
 
