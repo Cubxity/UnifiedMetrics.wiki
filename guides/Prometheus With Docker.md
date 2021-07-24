@@ -95,8 +95,9 @@ The following config is configured to use the `prometheus` network. If you are u
 change it to `pterodactyl_nw`.
 
 ```diff
-    security_opt:
-      - no-new-privileges:true
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+      - data-prometheus:/prometheus # Remove this line if remote_write is used
     networks:
 -      - prometheus
 +      - pterodactyl_nw
