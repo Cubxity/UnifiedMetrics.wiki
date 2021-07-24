@@ -1,5 +1,7 @@
 This guide will show you how to set up and configure Grafana dashboard for UnifiedMetrics.
 
+![Grafana Dashboard](https://raw.githubusercontent.com/Cubxity/UnifiedMetrics/dev/0.3.x/.github/assets/grafana.png)
+
 ## Setting up Grafana
 
 ### Grafana Cloud
