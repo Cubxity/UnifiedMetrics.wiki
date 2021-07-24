@@ -9,6 +9,10 @@ http:
   port: 9100
 ```
 
+> **WARNING:** The prometheus exporter does __**NOT**__ have authentication.
+> Avoid exposing the server to the internet without authentication.
+> Use internal networks when possible.
+
 ## Guides
 
 - [Prometheus With Docker](Prometheus-With-Docker)
