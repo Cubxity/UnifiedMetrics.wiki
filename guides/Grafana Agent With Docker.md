@@ -1,6 +1,8 @@
 This guide will show you how to set up Grafana Agent with Docker.
 This will allow you to push prometheus metrics directly to Grafana Cloud.
 
+![Diagram](assets/diagram-prometheus-remote.png)
+
 ## Prerequisites
 
 - `docker`
