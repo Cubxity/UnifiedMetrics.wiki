@@ -1,5 +1,14 @@
 This guide will show you how to set up Prometheus with Docker.
 
+There are two approaches this guide cover:
+
+- Writing metrics to a remote Prometheus server (such as Grafana Cloud) using remote_write
+- Storing metrics on the Prometheus server
+
+![Prometheus with remote_write](assets/diagram-prometheus-remote.png)
+
+![Prometheus server](assets/diagram-prometheus-server.png)
+
 ## Prerequisites
 
 - `docker`
@@ -33,7 +42,7 @@ services:
       - no-new-privileges:true
     volumes:
       - ./prometheus.yml:/etc/prometheus/prometheus.yml
-      - data-prometheus:/prometheus
+      - data-prometheus:/prometheus # Remove this line if remote_write is used
     networks:
       - prometheus
 
@@ -41,9 +50,11 @@ networks:
   prometheus:
     external: true
 
-volumes:
+volumes: # Remove this section if remote_write is used
   data-prometheus:
 ```
+
+> **Note:** Some sections are not required for `remote_write`, please read the comments.
 
 Create a file named `prometheus.yml` in the same directory.
 
@@ -59,7 +70,23 @@ scrape_configs:
 
   - job_name: "minecraft"
     static_configs:
-      - targets: [ "172.18.0.2:9100" ] # Specify the targets here
+      # Put your Minecraft server hosts here.
+      # Ensure that the exporter port is accessible from prometheus.
+      - targets:
+          - "172.18.0.1:9100"
+```
+
+Append the following __**ONLY IF**__ remote_write is used.
+
+```yml
+# Create an account at https://grafana.com/ and create an organization.
+# Put Prometheus remote write credentials here. Make sure to update the push URL to match yours.
+remote_write:
+  - url: https://prometheus-us-central1.grafana.net/api/prom/push
+    # Create an API key with write scope on Grafana Cloud 
+    basic_auth:
+      username: <instance id / remote_write username>
+      password: <api key / remote_write password>
 ```
 
 ### Network Configuration

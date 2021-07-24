@@ -1,5 +1,5 @@
-This guide will show you how to set up Grafana Agent with Docker.
-This will allow you to push prometheus metrics directly to Grafana Cloud.
+This guide will show you how to set up Grafana Agent with Docker. This allows you to push prometheus metrics directly to
+Grafana Cloud using remote_write.
 
 ![Diagram](assets/diagram-prometheus-remote.png)
 
@@ -68,9 +68,10 @@ prometheus:
         # Create an account at https://grafana.com/ and create an organization.
         # Put Prometheus remote write credentials here. Make sure to update the push URL to match yours.
         - url: https://prometheus-us-central1.grafana.net/api/prom/push
+          # Create an API key with write scope on Grafana Cloud
           basic_auth:
-            username: <The provided username>
-            password: <API Key with Write scope>
+            username: <instance id / remote_write username>
+            password: <api key / remote_write password>
 ```
 
 ### Network Configuration
