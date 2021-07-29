@@ -51,12 +51,12 @@ saying `Data source is working`.
 Select the appropriate dashboard for your setup. Then, import it to Grafana by using the `+` button. Configure the
 appropriate data source, and you should be good to go.
 
-### UnifiedMetrics 0.2.x (stable)
-
-- [InfluxDB (InfluxQL)](https://grafana.com/grafana/dashboards/13860)
-- [Prometheus](https://grafana.com/grafana/dashboards/14017)
-
-### UnifiedMetrics 0.3.x (development)
+### UnifiedMetrics 0.3.x (stable)
 
 - [InfluxDB (Flux)](https://grafana.com/grafana/dashboards/14755)
 - [Prometheus](https://grafana.com/grafana/dashboards/14756)
+
+### UnifiedMetrics 0.2.x (legacy)
+
+- [InfluxDB (InfluxQL)](https://grafana.com/grafana/dashboards/13860)
+- [Prometheus](https://grafana.com/grafana/dashboards/14017)
