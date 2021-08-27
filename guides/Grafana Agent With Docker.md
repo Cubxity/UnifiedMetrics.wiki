@@ -34,10 +34,11 @@ services:
     security_opt:
       - no-new-privileges:true
     volumes:
-      - ./agent.yml:/etc/agent-config/
+      - ./agent.yml:/etc/agent-config/agent.yml
     entrypoint:
       - /bin/agent
       - -config.file=/etc/agent-config/agent.yml
+      - -prometheus.wal-directory=/tmp/agent/wal
     networks:
       - prometheus
 
