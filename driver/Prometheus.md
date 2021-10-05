@@ -11,6 +11,10 @@ mode: "HTTP" # "HTTP" or "PUSHGATEWAY"
 http:
   host: "0.0.0.0"
   port: 9100 # The default in 0.4.x will be 9970.
+  authentication:
+    scheme: "NONE" # "NONE" or "BASIC"
+    username: "username"
+    password: "password"
 
 # Applies to "PUSHGATEWAY" mode.
 # Note that this is NOT compatible with remote_write.
