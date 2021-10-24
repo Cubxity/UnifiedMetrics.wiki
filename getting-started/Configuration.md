@@ -1,4 +1,4 @@
-The main configuration file (`config.yml`) can be located in `plugins/UnifiedMetrics` or `config/UnifiedMetrics`.
+The main configuration file (`config.yml`) can be located in `plugins/UnifiedMetrics` or `config/unifiedmetrics`.
 
 **Default config:**
 ```yml
