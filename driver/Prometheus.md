@@ -28,7 +28,7 @@ pushGateway:
   interval: 10
 ```
 
-> **WARNING:** The prometheus exporter does __**NOT**__ have authentication.
+> **WARNING:** The prometheus exporter does __**NOT**__ have authentication by default.
 > Avoid exposing the server to the internet without authentication.
 > Use internal networks when possible.
 
